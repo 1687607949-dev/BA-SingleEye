@@ -1,0 +1,193 @@
+{
+  "fps": 60,
+  "width": 1080,
+  "height": 1440,
+  "frames": 808,
+  "anchor": [
+    500,
+    793
+  ],
+  "introEnd": 106,
+  "outroStart": 772,
+  "shots": [
+    {
+      "id": 3,
+      "start": 106,
+      "end": 134
+    },
+    {
+      "id": 15,
+      "start": 134,
+      "end": 162
+    },
+    {
+      "id": 12,
+      "start": 162,
+      "end": 190
+    },
+    {
+      "id": 22,
+      "start": 190,
+      "end": 218
+    },
+    {
+      "id": 4,
+      "start": 218,
+      "end": 244
+    },
+    {
+      "id": 18,
+      "start": 244,
+      "end": 272
+    },
+    {
+      "id": 5,
+      "start": 272,
+      "end": 300
+    },
+    {
+      "id": 2,
+      "start": 300,
+      "end": 328
+    },
+    {
+      "id": 6,
+      "start": 328,
+      "end": 356
+    },
+    {
+      "id": 14,
+      "start": 356,
+      "end": 384
+    },
+    {
+      "id": 21,
+      "start": 384,
+      "end": 412
+    },
+    {
+      "id": 7,
+      "start": 412,
+      "end": 438
+    },
+    {
+      "id": 8,
+      "start": 438,
+      "end": 466
+    },
+    {
+      "id": 9,
+      "start": 466,
+      "end": 494
+    },
+    {
+      "id": 11,
+      "start": 494,
+      "end": 522
+    },
+    {
+      "id": 10,
+      "start": 522,
+      "end": 550
+    },
+    {
+      "id": 13,
+      "start": 550,
+      "end": 564
+    },
+    {
+      "id": 1,
+      "start": 564,
+      "end": 578
+    },
+    {
+      "id": 26,
+      "start": 578,
+      "end": 592
+    },
+    {
+      "id": 16,
+      "start": 592,
+      "end": 604
+    },
+    {
+      "id": 19,
+      "start": 604,
+      "end": 618
+    },
+    {
+      "id": 20,
+      "start": 618,
+      "end": 632
+    },
+    {
+      "id": 23,
+      "start": 632,
+      "end": 646
+    },
+    {
+      "id": 24,
+      "start": 646,
+      "end": 660
+    },
+    {
+      "id": 25,
+      "start": 660,
+      "end": 674
+    },
+    {
+      "id": 12,
+      "start": 674,
+      "end": 688
+    },
+    {
+      "id": 18,
+      "start": 688,
+      "end": 702
+    },
+    {
+      "id": 3,
+      "start": 702,
+      "end": 716
+    },
+    {
+      "id": 26,
+      "start": 716,
+      "end": 744
+    },
+    {
+      "id": 17,
+      "start": 744,
+      "end": 772
+    }
+  ],
+  "labels": {
+    "1": "Reisa",
+    "2": "Karin",
+    "3": "Arona",
+    "4": "Hifumi",
+    "5": "Ui",
+    "6": "Hanako",
+    "7": "Kikyou",
+    "8": "Hina",
+    "9": "Michiru",
+    "10": "Hasumi",
+    "11": "Chiaki",
+    "12": "Arisu",
+    "13": "Mari",
+    "14": "Saori",
+    "15": "Shiroko",
+    "16": "Miyako",
+    "17": "Kei",
+    "18": "Kayoko",
+    "19": "Natsu",
+    "20": "Yuuka",
+    "21": "Maki",
+    "22": "Hikari",
+    "23": "Nozomi",
+    "24": "Sumire",
+    "25": "Kisaki",
+    "26": "Kazusa"
+  },
+  "notes": "V3 on-screen labels; 4 reprises; A full beat / B half beat; names are production labels, Miyako was tentative."
+}

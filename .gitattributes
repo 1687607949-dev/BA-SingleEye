@@ -1,0 +1,13 @@
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.mp4 binary
+*.m4a binary
+*.webp binary
+
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.svg text eol=lf

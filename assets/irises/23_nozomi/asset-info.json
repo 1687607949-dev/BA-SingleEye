@@ -1,0 +1,27 @@
+{
+  "id": 23,
+  "source_filename": "薄荷绿精灵少女的俏皮军帽肖像.png",
+  "asset_folder": "23_nozomi",
+  "role_id": "nozomi",
+  "role_id_status": "working_label",
+  "canvas": [
+    512,
+    512
+  ],
+  "iris_size": [
+    432,
+    486
+  ],
+  "pivot": [
+    256,
+    256
+  ],
+  "screen_anchor": [
+    500,
+    793
+  ],
+  "screen_iris_width": 306,
+  "pupil_independent": true,
+  "approved_reused": false,
+  "note": "Visible traits reproduced using SVG; hidden portion reconstructed."
+}

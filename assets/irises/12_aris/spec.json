@@ -1,0 +1,21 @@
+{
+  "character": "Arisu",
+  "canvas": [
+    512,
+    512
+  ],
+  "iris_center": [
+    256,
+    256
+  ],
+  "iris_width": 432,
+  "iris_height": 486,
+  "screen_anchor": [
+    500,
+    793
+  ],
+  "screen_iris_width": 306,
+  "pupil_independent": true,
+  "method": "SVG paths, gradients; 4x supersampled",
+  "note": "Occluded upper portion reconstructed by design; ring traces remain static, only center oval animates."
+}

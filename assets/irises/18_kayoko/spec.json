@@ -1,0 +1,27 @@
+{
+  "canvas": [
+    512,
+    512
+  ],
+  "iris_nominal_bounds": [
+    40,
+    13,
+    472,
+    499
+  ],
+  "iris_nominal_size": [
+    432,
+    486
+  ],
+  "pivot": [
+    256,
+    256
+  ],
+  "screen_anchor": [
+    500,
+    793
+  ],
+  "screen_iris_width": 306,
+  "source": "user-provided red-eye reference",
+  "method": "SVG procedural; hidden upper iris reconstructed; pupil independent"
+}

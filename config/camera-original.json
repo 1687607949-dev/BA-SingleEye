@@ -1,0 +1,366 @@
+[
+  {
+    "id": 1,
+    "name": "2fb564d5-4be5-4746-8c9a-fca273991f25.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      435,
+      630
+    ],
+    "estimated_iris_width": 126,
+    "zoom": 2.429
+  },
+  {
+    "id": 2,
+    "name": "72c0b7f9-edff-4825-97ac-ebcd6e9d05be.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      753,
+      588
+    ],
+    "estimated_iris_width": 102,
+    "zoom": 3.0
+  },
+  {
+    "id": 3,
+    "name": "arona_spr_05-4x.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      468,
+      558
+    ],
+    "estimated_iris_width": 126,
+    "zoom": 2.429
+  },
+  {
+    "id": 4,
+    "name": "CH0058_spr_00.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      432,
+      579
+    ],
+    "estimated_iris_width": 135,
+    "zoom": 2.267
+  },
+  {
+    "id": 5,
+    "name": "CH0204_spr_00.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      501,
+      660
+    ],
+    "estimated_iris_width": 75,
+    "zoom": 4.08
+  },
+  {
+    "id": 6,
+    "name": "CH0209_spr_02.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      471,
+      555
+    ],
+    "estimated_iris_width": 96,
+    "zoom": 3.188
+  },
+  {
+    "id": 7,
+    "name": "CH0225_spr_00.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      540,
+      528
+    ],
+    "estimated_iris_width": 87,
+    "zoom": 3.517
+  },
+  {
+    "id": 8,
+    "name": "CH0230_spr_03.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      438,
+      765
+    ],
+    "estimated_iris_width": 108,
+    "zoom": 2.833
+  },
+  {
+    "id": 9,
+    "name": "ChatGPT 图像 2026年12月2日 22_27_48-2.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      486,
+      537
+    ],
+    "estimated_iris_width": 102,
+    "zoom": 3.0
+  },
+  {
+    "id": 10,
+    "name": "ChatGPT 图像 2026年12月2日 22_27_49-3.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      528,
+      573
+    ],
+    "estimated_iris_width": 87,
+    "zoom": 3.517
+  },
+  {
+    "id": 11,
+    "name": "chiaki_spr_01-4x.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      744,
+      567
+    ],
+    "estimated_iris_width": 93,
+    "zoom": 3.29
+  },
+  {
+    "id": 12,
+    "name": "e534730e-8e73-483b-8454-b27a8ff2d09c.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      432,
+      588
+    ],
+    "estimated_iris_width": 129,
+    "zoom": 2.372
+  },
+  {
+    "id": 13,
+    "name": "mari_spr_00.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      777,
+      564
+    ],
+    "estimated_iris_width": 96,
+    "zoom": 3.188
+  },
+  {
+    "id": 14,
+    "name": "saori_spr_04.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      756,
+      561
+    ],
+    "estimated_iris_width": 102,
+    "zoom": 3.0
+  },
+  {
+    "id": 15,
+    "name": "shiroko_spr_00.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      423,
+      585
+    ],
+    "estimated_iris_width": 120,
+    "zoom": 2.55
+  },
+  {
+    "id": 16,
+    "name": "冰雪银发少女的静谧微笑.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      780,
+      546
+    ],
+    "estimated_iris_width": 114,
+    "zoom": 2.684
+  },
+  {
+    "id": 17,
+    "name": "白发少女与绯红环瞳.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      459,
+      561
+    ],
+    "estimated_iris_width": 114,
+    "zoom": 2.684
+  },
+  {
+    "id": 18,
+    "name": "白发红眸花饰少女肖像.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      474,
+      624
+    ],
+    "estimated_iris_width": 81,
+    "zoom": 3.778
+  },
+  {
+    "id": 19,
+    "name": "粉发红眸少女的清晰肖像.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      486,
+      585
+    ],
+    "estimated_iris_width": 99,
+    "zoom": 3.091
+  },
+  {
+    "id": 20,
+    "name": "紫发少女与白色头饰特写.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      474,
+      606
+    ],
+    "estimated_iris_width": 117,
+    "zoom": 2.615
+  },
+  {
+    "id": 21,
+    "name": "红发少女与QiN针织帽.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      462,
+      585
+    ],
+    "estimated_iris_width": 111,
+    "zoom": 2.757
+  },
+  {
+    "id": 22,
+    "name": "绿发精灵少女的军帽肖像.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      441,
+      597
+    ],
+    "estimated_iris_width": 117,
+    "zoom": 2.615
+  },
+  {
+    "id": 23,
+    "name": "薄荷绿精灵少女的俏皮军帽肖像.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      810,
+      567
+    ],
+    "estimated_iris_width": 102,
+    "zoom": 3.0
+  },
+  {
+    "id": 24,
+    "name": "薰衣草玫瑰发饰少女肖像.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      453,
+      525
+    ],
+    "estimated_iris_width": 111,
+    "zoom": 2.757
+  },
+  {
+    "id": 25,
+    "name": "雨伞下的冷眸少女.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      498,
+      573
+    ],
+    "estimated_iris_width": 93,
+    "zoom": 3.29
+  },
+  {
+    "id": 26,
+    "name": "黑发粉耳红眸少女头像.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "anchor": [
+      780,
+      546
+    ],
+    "estimated_iris_width": 90,
+    "zoom": 3.4
+  }
+]

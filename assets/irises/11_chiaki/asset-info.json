@@ -1,0 +1,27 @@
+{
+  "id": 11,
+  "source_filename": "chiaki_spr_01-4x.png",
+  "asset_folder": "11_chiaki",
+  "role_id": "chiaki",
+  "role_id_status": "working_label",
+  "canvas": [
+    512,
+    512
+  ],
+  "iris_size": [
+    432,
+    486
+  ],
+  "pivot": [
+    256,
+    256
+  ],
+  "screen_anchor": [
+    500,
+    793
+  ],
+  "screen_iris_width": 306,
+  "pupil_independent": true,
+  "approved_reused": false,
+  "note": "Visible traits reproduced using SVG; hidden portion reconstructed."
+}

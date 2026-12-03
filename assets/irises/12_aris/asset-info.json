@@ -1,0 +1,27 @@
+{
+  "id": 12,
+  "source_filename": "e534730e-8e73-483b-8454-b27a8ff2d09c.png",
+  "asset_folder": "12_aris",
+  "role_id": "aris",
+  "role_id_status": "working_label",
+  "canvas": [
+    512,
+    512
+  ],
+  "iris_size": [
+    432,
+    486
+  ],
+  "pivot": [
+    256,
+    256
+  ],
+  "screen_anchor": [
+    500,
+    793
+  ],
+  "screen_iris_width": 306,
+  "pupil_independent": true,
+  "approved_reused": true,
+  "note": "Visible traits reproduced using SVG; hidden portion reconstructed."
+}

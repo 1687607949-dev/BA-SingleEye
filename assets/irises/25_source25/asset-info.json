@@ -1,0 +1,27 @@
+{
+  "id": 25,
+  "source_filename": "雨伞下的冷眸少女.png",
+  "asset_folder": "25_source25",
+  "role_id": "source25",
+  "role_id_status": "provisional",
+  "canvas": [
+    512,
+    512
+  ],
+  "iris_size": [
+    432,
+    486
+  ],
+  "pivot": [
+    256,
+    256
+  ],
+  "screen_anchor": [
+    500,
+    793
+  ],
+  "screen_iris_width": 306,
+  "pupil_independent": true,
+  "approved_reused": false,
+  "note": "Visible traits reproduced using SVG; hidden portion reconstructed. Lens overlay for 25 not included."
+}

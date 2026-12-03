@@ -1,0 +1,236 @@
+[
+  {
+    "id": 1,
+    "name": "Reisa",
+    "source_filename": "2fb564d5-4be5-4746-8c9a-fca273991f25.png",
+    "character_folder": "01",
+    "iris_folder": "01_reisa",
+    "approved_batch": "BA-precise-3",
+    "name_status": "production_label"
+  },
+  {
+    "id": 2,
+    "name": "Karin",
+    "source_filename": "72c0b7f9-edff-4825-97ac-ebcd6e9d05be.png",
+    "character_folder": "02",
+    "iris_folder": "02_karin",
+    "approved_batch": "BA-precise-3",
+    "name_status": "production_label"
+  },
+  {
+    "id": 3,
+    "name": "Arona",
+    "source_filename": "arona_spr_05-4x.png",
+    "character_folder": "03",
+    "iris_folder": "03_arona",
+    "approved_batch": "BA-precise-3",
+    "name_status": "production_label"
+  },
+  {
+    "id": 4,
+    "name": "Hifumi",
+    "source_filename": "CH0058_spr_00.png",
+    "character_folder": "04",
+    "iris_folder": "04_CH0058",
+    "approved_batch": "BA-precise-5",
+    "name_status": "production_label"
+  },
+  {
+    "id": 5,
+    "name": "Ui",
+    "source_filename": "CH0204_spr_00.png",
+    "character_folder": "05",
+    "iris_folder": "05_CH0204",
+    "approved_batch": "BA-precise-5",
+    "name_status": "production_label"
+  },
+  {
+    "id": 6,
+    "name": "Hanako",
+    "source_filename": "CH0209_spr_02.png",
+    "character_folder": "06",
+    "iris_folder": "06_hanako",
+    "approved_batch": "BA-precise-5",
+    "name_status": "production_label"
+  },
+  {
+    "id": 7,
+    "name": "Kikyou",
+    "source_filename": "CH0225_spr_00.png",
+    "character_folder": "07",
+    "iris_folder": "07_CH0225",
+    "approved_batch": "BA-precise-5",
+    "name_status": "production_label"
+  },
+  {
+    "id": 8,
+    "name": "Hina",
+    "source_filename": "CH0230_spr_03.png",
+    "character_folder": "08",
+    "iris_folder": "08_CH0230",
+    "approved_batch": "BA-precise-5",
+    "name_status": "production_label"
+  },
+  {
+    "id": 9,
+    "name": "Michiru",
+    "source_filename": "ChatGPT 图像 2026年12月2日 22_27_48-2.png",
+    "character_folder": "09",
+    "iris_folder": "09_source09",
+    "approved_batch": "BA-redo-3-v2",
+    "name_status": "production_label"
+  },
+  {
+    "id": 10,
+    "name": "Hasumi",
+    "source_filename": "ChatGPT 图像 2026年12月2日 22_27_49-3.png",
+    "character_folder": "10",
+    "iris_folder": "10_source10",
+    "approved_batch": "BA-redo-3-v2",
+    "name_status": "production_label"
+  },
+  {
+    "id": 11,
+    "name": "Chiaki",
+    "source_filename": "chiaki_spr_01-4x.png",
+    "character_folder": "11",
+    "iris_folder": "11_chiaki",
+    "approved_batch": "BA-redo-3-v2",
+    "name_status": "production_label"
+  },
+  {
+    "id": 12,
+    "name": "Arisu",
+    "source_filename": "e534730e-8e73-483b-8454-b27a8ff2d09c.png",
+    "character_folder": "12",
+    "iris_folder": "12_aris",
+    "approved_batch": "BA-redo-5-v3",
+    "name_status": "production_label"
+  },
+  {
+    "id": 13,
+    "name": "Mari",
+    "source_filename": "mari_spr_00.png",
+    "character_folder": "13",
+    "iris_folder": "13_mari",
+    "approved_batch": "BA-redo-5-v3",
+    "name_status": "production_label"
+  },
+  {
+    "id": 14,
+    "name": "Saori",
+    "source_filename": "saori_spr_04.png",
+    "character_folder": "14",
+    "iris_folder": "14_saori",
+    "approved_batch": "BA-redo-5-v3",
+    "name_status": "production_label"
+  },
+  {
+    "id": 15,
+    "name": "Shiroko",
+    "source_filename": "shiroko_spr_00.png",
+    "character_folder": "15",
+    "iris_folder": "15_shiroko",
+    "approved_batch": "BA-redo-5-v3",
+    "name_status": "production_label"
+  },
+  {
+    "id": 16,
+    "name": "Miyako",
+    "source_filename": "冰雪银发少女的静谧微笑.png",
+    "character_folder": "16",
+    "iris_folder": "16_source16",
+    "approved_batch": "BA-redo-5-v3",
+    "name_status": "tentative"
+  },
+  {
+    "id": 17,
+    "name": "Kei",
+    "source_filename": "白发少女与绯红环瞳.png",
+    "character_folder": "17",
+    "iris_folder": "17_kei",
+    "approved_batch": "BA-precise-17-19",
+    "name_status": "production_label"
+  },
+  {
+    "id": 18,
+    "name": "Kayoko",
+    "source_filename": "白发红眸花饰少女肖像.png",
+    "character_folder": "18",
+    "iris_folder": "18_kayoko",
+    "approved_batch": "BA-precise-17-19",
+    "name_status": "production_label"
+  },
+  {
+    "id": 19,
+    "name": "Natsu",
+    "source_filename": "粉发红眸少女的清晰肖像.png",
+    "character_folder": "19",
+    "iris_folder": "19_source19",
+    "approved_batch": "BA-precise-17-19",
+    "name_status": "production_label"
+  },
+  {
+    "id": 20,
+    "name": "Yuuka",
+    "source_filename": "紫发少女与白色头饰特写.png",
+    "character_folder": "20",
+    "iris_folder": "20_source20",
+    "approved_batch": "BA-precise-20-22-v2",
+    "name_status": "production_label"
+  },
+  {
+    "id": 21,
+    "name": "Maki",
+    "source_filename": "红发少女与QiN针织帽.png",
+    "character_folder": "21",
+    "iris_folder": "21_maki",
+    "approved_batch": "BA-precise-20-22-v2",
+    "name_status": "production_label"
+  },
+  {
+    "id": 22,
+    "name": "Hikari",
+    "source_filename": "绿发精灵少女的军帽肖像.png",
+    "character_folder": "22",
+    "iris_folder": "22_hikari",
+    "approved_batch": "BA-precise-20-22-v2",
+    "name_status": "production_label"
+  },
+  {
+    "id": 23,
+    "name": "Nozomi",
+    "source_filename": "薄荷绿精灵少女的俏皮军帽肖像.png",
+    "character_folder": "23",
+    "iris_folder": "23_nozomi",
+    "approved_batch": "BA-final-23-26",
+    "name_status": "production_label"
+  },
+  {
+    "id": 24,
+    "name": "Sumire",
+    "source_filename": "薰衣草玫瑰发饰少女肖像.png",
+    "character_folder": "24",
+    "iris_folder": "24_source24",
+    "approved_batch": "BA-final-23-26",
+    "name_status": "production_label"
+  },
+  {
+    "id": 25,
+    "name": "Kisaki",
+    "source_filename": "雨伞下的冷眸少女.png",
+    "character_folder": "25",
+    "iris_folder": "25_source25",
+    "approved_batch": "BA-final-23-26",
+    "name_status": "production_label"
+  },
+  {
+    "id": 26,
+    "name": "Kazusa",
+    "source_filename": "黑发粉耳红眸少女头像.png",
+    "character_folder": "26",
+    "iris_folder": "26_kazusa",
+    "approved_batch": "BA-final-23-26",
+    "name_status": "production_label"
+  }
+]

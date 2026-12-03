@@ -1,0 +1,27 @@
+{
+  "id": 5,
+  "source_filename": "CH0204_spr_00.png",
+  "asset_folder": "05_CH0204",
+  "role_id": "CH0204",
+  "role_id_status": "provisional",
+  "canvas": [
+    512,
+    512
+  ],
+  "iris_size": [
+    432,
+    486
+  ],
+  "pivot": [
+    256,
+    256
+  ],
+  "screen_anchor": [
+    500,
+    793
+  ],
+  "screen_iris_width": 306,
+  "pupil_independent": true,
+  "approved_reused": false,
+  "note": "Visible traits reproduced using SVG; hidden portion reconstructed."
+}

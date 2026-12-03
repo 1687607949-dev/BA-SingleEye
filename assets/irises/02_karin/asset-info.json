@@ -1,0 +1,27 @@
+{
+  "id": 2,
+  "source_filename": "72c0b7f9-edff-4825-97ac-ebcd6e9d05be.png",
+  "asset_folder": "02_karin",
+  "role_id": "karin",
+  "role_id_status": "working_label",
+  "canvas": [
+    512,
+    512
+  ],
+  "iris_size": [
+    432,
+    486
+  ],
+  "pivot": [
+    256,
+    256
+  ],
+  "screen_anchor": [
+    500,
+    793
+  ],
+  "screen_iris_width": 306,
+  "pupil_independent": true,
+  "approved_reused": false,
+  "note": "Visible traits reproduced using SVG; hidden portion reconstructed."
+}

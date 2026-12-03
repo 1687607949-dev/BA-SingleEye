@@ -1,0 +1,12 @@
+{
+  "color": [
+    12,
+    10,
+    16
+  ],
+  "sigma_screen_px": 16.0,
+  "opacity_min": 0.19,
+  "opacity_max": 0.34,
+  "opacity_scale": 0.24,
+  "opacity_offset": 0.16
+}
