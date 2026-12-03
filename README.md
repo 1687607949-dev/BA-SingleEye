@@ -23,6 +23,21 @@
 
 更多操作说明见 [详细制作流程](docs/WORKFLOW.md) 与 [动画参数](docs/ANIMATION.md)。
 
+## 本仓库包含什么
+
+| 目录 | 是否包含 | 说明 |
+|---|---|---|
+| `src/` `docs/` `config/` `legacy/` | ✅ | 渲染器、制作文档、逐角色参数、历史脚本 |
+| `assets/irises/` | ✅ | 30 套虹膜素材（27 角色 + 备用） |
+| `assets/audio/` | ✅ | 原工程音轨 |
+| `examples/` `output/` | ✅ | 检查图、三角色鼠标跟随 HTML、V3 成片 |
+| `assets/characters/` | ❌ | 26 角色的眼部底图 `clean.png`、遮罩、阴影、坐标 |
+| `assets/source/` | ❌ | 高清重绘图与 4× 超分图 |
+
+**因此本仓库不能直接渲染出成片**：`src/render.py` 第 13 行读取 `assets/characters/01/clean.png`，
+缺这两个目录会直接报错。仓库定位是**代码与制作方法的公开存档**，素材分包体积过大未纳入。
+要复现请自备对应素材；`src/verify_assets.py` 可以用来检查缺了哪些文件。
+
 ## 本地运行
 
 需要 Python 3.10+、FFmpeg（含 libx264）、CairoSVG 所需的 Cairo 本地库。Windows 若 CairoSVG 无法加载 Cairo，可安装对应运行库，或使用 WSL。建议安装 DejaVu Sans Bold；也可设置环境变量 `BA_FONT` 指向本机已有的粗体字体（不随项目分发字体）。
